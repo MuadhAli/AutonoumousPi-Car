@@ -1,0 +1,50 @@
+{
+    "camera": {
+        "device_id": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "detection": {
+        "blur_kernel_size": 5,
+        "binary_threshold": 127,
+        "min_contour_area": 100,
+        "roi_height_ratio": 0.6,
+        "roi_strategy": "trapezoidal",
+        "hough_threshold": 30,
+        "hough_min_line_length": 50,
+        "hough_max_line_gap": 20,
+        "angle_smoothing_factor": 0.3,
+        "angle_weight_basic": 0.5,
+        "angle_weight_perspective": 0.3,
+        "angle_weight_distance": 0.2,
+        "use_adaptive_threshold": false,
+        "enhance_contrast": false,
+        "skeleton_iterations": 10,
+        "centroid_region_size": 50
+    },
+    "debug": {
+        "show_processed_image": false,
+        "show_detected_line": true,
+        "print_angle": true,
+        "save_debug_frames": false,
+        "debug_frame_interval": 30,
+        "log_level": "INFO"
+    },
+    "performance": {
+        "max_fps": 30,
+        "min_fps": 5,
+        "adaptive_fps": true,
+        "processing_timeout": 100,
+        "memory_limit_mb": 100,
+        "gc_threshold": 0.8,
+        "enable_optimization": true,
+        "auto_optimization": true,
+        "enable_profiling": false,
+        "profile_interval": 10,
+        "use_threading": true,
+        "thread_pool_size": 2,
+        "enable_roi_optimization": true,
+        "downscale_factor": 1.0
+    }
+}

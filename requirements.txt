@@ -1,0 +1,14 @@
+# Simple Line Follower Dependencies
+# Optimized for Raspberry Pi 4
+
+# Core computer vision library
+opencv-python>=4.5.0
+
+# Numerical computing
+numpy>=1.19.0
+
+# Optional: For advanced debugging and visualization
+matplotlib>=3.3.0
+
+# Optional: For configuration file handling
+# (using built-in json module instead)
